@@ -11,7 +11,7 @@ A continuación encontrará documentos de Inventario de pruebas exploratorias pa
 
 **Inventario de pruebas para administrador de la aplicación Ghost**
 
-[inventario-pruebas-exploratorias_Administrador.xlsx](https://github.com/lfnavarroj1/MISW4103_202215_INCIDENCIAS_GHOST/files/9793267/inventario-pruebas-exploratorias_Administrador.xlsx)
+[inventario-pruebas-exploratorias_Administrador.xlsx](https://github.com/lfnavarroj1/MISW4103_202215_INCIDENCIAS_GHOST/files/9794517/inventario-pruebas-exploratorias_Administrador.xlsx)
 
 
 
