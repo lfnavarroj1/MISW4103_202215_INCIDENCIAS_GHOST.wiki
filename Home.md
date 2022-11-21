@@ -1,0 +1,1 @@
+Welcome to the MISW4103_202215_INCIDENCIAS_GHOST wiki!
