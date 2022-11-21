@@ -1,4 +1,4 @@
-#Cypress
+# Cypress
 
 ### Ventajas
 * La configuración para realizar correr todos los escenarios y realizar captura al finar, es bastante sencilla.
@@ -19,7 +19,7 @@ Aunque no tiene una interfaz gráfica, presenta los escenarios en los navegadore
 * Se deben configurar dos archivos para poder ejecutar las pruebas.
 * Aunque la fiabilidad es más alta en cuanto a la ejecución del escenario, la curva de aprendizaje también requiere mayor esfuerzo (que Cypress) para hacer funcionar el sistema.
 
-#ResembleJS
+# ResembleJS
 
 ### Ventajas
 * Fácil configuración.
@@ -32,7 +32,7 @@ Aunque no tiene una interfaz gráfica, presenta los escenarios en los navegadore
 * Requiere conocimientos sólidos de JS para configurar la herramienta de forma adecuada.
 * El reporte se debe configurar manualmente, al igual que el estilo.
 
-#BackstopJS
+# BackstopJS
 
 ### Ventajas
 * Calcula la diferencia porcentual en la interfaz y en el DOM.
